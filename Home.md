@@ -20,13 +20,15 @@ Here comes my text. The next one is a set of steps:
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![](https://github.com/Vangitto/Challenge/blob/main/flores%20amarillas.jpg)
+<div align="left">
+<img src="https://github.com/Vangitto/Challenge/blob/main/flores%20amarillas.jpg" width="600">
+</div>
 
 ### Let's be in touch!
 
 [vange.sorello@hotmail.com](mailto:vange.sorello@hotmail.com)
 
-<div align="left">
+<div align="center">
       <a href="https://www.youtube.com/watch?v=sT1KpjKbsTk">
          <img src="https://img.youtube.com/vi/sT1KpjKbsTk/0.jpg" style="width:100%;">
       </a>
